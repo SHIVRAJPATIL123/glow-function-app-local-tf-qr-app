@@ -1,0 +1,11 @@
+npm install 
+
+
+func start
+
+func azure functionapp publish <YOUR_FUNCTION_APP_NAME>
+
+
+curl -X POST https://shivraj-function-qr.azurewebsites.net/api/generateqrcode \
+  -H "Content-Type: application/json" \
+  -d '{"url":"https://shivrajpatil.super.site/"}'
